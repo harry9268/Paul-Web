@@ -568,6 +568,9 @@ a.citem:hover > svg { transform: rotate(-45deg); }
 .footer__big i { font-style: italic; }
 .footer__bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; font-size: .78rem; color: rgba(255, 255, 255, .45); }
 .footer__bottom a { text-decoration: underline; text-underline-offset: 3px; }
+.footer__credit { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line-l); text-align: center; font-size: .74rem; letter-spacing: .08em; color: rgba(255, 255, 255, .4); }
+.footer__credit a { color: var(--gold-l); font-weight: 500; transition: color .3s, letter-spacing .4s var(--ease); }
+.footer__credit a:hover { color: #fff; letter-spacing: .14em; }
 
 /* ---------- Floating buttons ---------- */
 .wa-float {
