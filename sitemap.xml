@@ -25,30 +25,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.paulvandevondel-avocat.fr/apropos.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.paulvandevondel-avocat.fr/apropos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.paulvandevondel-avocat.fr/en-apropos.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.paulvandevondel-avocat.fr/es-apropos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.paulvandevondel-avocat.fr/en-apropos.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.paulvandevondel-avocat.fr/apropos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.paulvandevondel-avocat.fr/en-apropos.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.paulvandevondel-avocat.fr/es-apropos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.paulvandevondel-avocat.fr/es-apropos.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.paulvandevondel-avocat.fr/apropos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.paulvandevondel-avocat.fr/en-apropos.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.paulvandevondel-avocat.fr/es-apropos.html"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.paulvandevondel-avocat.fr/domaines.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.paulvandevondel-avocat.fr/domaines.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.paulvandevondel-avocat.fr/en-domaines.html"/>
@@ -143,45 +119,5 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.paulvandevondel-avocat.fr/es-contact.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.paulvandevondel-avocat.fr/article-contester-decision-administrative.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.paulvandevondel-avocat.fr/article-divorce-consentement-mutuel.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.paulvandevondel-avocat.fr/article-facture-impayee-recouvrement.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.paulvandevondel-avocat.fr/article-garantie-legale-conformite.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.paulvandevondel-avocat.fr/es-article-garde-a-vue-droits.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.paulvandevondel-avocat.fr/article-garde-a-vue-droits.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.paulvandevondel-avocat.fr/es-article-recuperer-depot-de-garantie.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.paulvandevondel-avocat.fr/article-recuperer-depot-de-garantie.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
   </url>
 </urlset>

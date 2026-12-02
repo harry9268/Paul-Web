@@ -791,3 +791,26 @@ a.citem:hover > svg { transform: rotate(-45deg); }
 .cookie__yes { background: var(--navy); color: var(--gold-l); }
 .cookie__yes:hover { background: var(--gold); color: var(--navy); }
 @media (max-width: 620px) { .cookie { left: 12px; bottom: 12px; width: calc(100% - 24px); } .cookie__btns button { flex: 1; } }
+
+/* Press + merged about */
+.press { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.press-card { position: relative; display: flex; flex-direction: column; padding: clamp(30px, 3.5vw, 46px); border-radius: var(--radius); background: #fff; border: 1px solid var(--line); overflow: hidden; isolation: isolate; transition: transform .6s var(--ease), box-shadow .6s var(--ease), color .5s; }
+.press-card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--navy); transform: translateY(101%); transition: transform .7s var(--ease); }
+.press-card:hover { transform: translateY(-8px); box-shadow: 0 40px 70px -35px rgba(10, 20, 41, .5); color: #fff; }
+.press-card:hover::after { transform: none; }
+.press-card__src { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
+.press-card:hover .press-card__src { border-color: var(--line-l); }
+.press-card__src span { font-family: var(--serif); font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-weight: 600; letter-spacing: .01em; color: var(--navy); transition: color .5s; }
+.press-card:hover .press-card__src span { color: var(--gold-l); }
+.press-card__src small { font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.press-card__date { font-size: .74rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-d); margin-bottom: 12px; }
+.press-card h3 { font-size: clamp(1.4rem, 2vw, 1.75rem); font-style: italic; line-height: 1.25; margin-bottom: 26px; }
+.press-card .ncard__more { color: var(--gold-d); }
+.press-card:hover .ncard__more { color: var(--gold-l); }
+.press-card .ncard__more svg { width: 16px; }
+.press-card:hover .ncard__more svg { transform: translate(3px, -3px); }
+.tl-photo { margin: 40px 0 0; }
+.tl-photo .img-reveal { aspect-ratio: 3 / 2; }
+.tl-photo figcaption { margin-top: 12px; font-size: .82rem; color: rgba(255, 255, 255, .6); line-height: 1.5; }
+.tl-wrap .section-head { margin-bottom: 0; }
+@media (max-width: 860px) { .press { grid-template-columns: 1fr; } }
