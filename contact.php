@@ -6,7 +6,7 @@
 
 // ===================== CONFIGURATION =====================
 $TO       = 'pvandevondel.avocat@outlook.fr';           // destinataire
-$FROM     = 'contact@paulvandevondel-avocat.fr';        // expéditeur (adresse du domaine)
+$FROM     = 'noreply@paulvandevondel-avocat.fr';        // expéditeur technique uniquement (Paul reçoit tout sur $TO ; « Répondre » écrit au client)
 $SITE     = 'paulvandevondel-avocat.fr';
 // =========================================================
 
