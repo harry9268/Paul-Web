@@ -1,6 +1,6 @@
 <?php
 /**
- * Formulaire de contact — Maître Paul Van de Vondel
+ * Formulaire de contact | Maître Paul Van de Vondel
  * Envoie la demande par email au cabinet. Réalisé par Impulsa Digital.
  */
 
@@ -54,14 +54,14 @@ if ($nom === '' || $message === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)
 }
 
 $langue = ['fr' => 'Français', 'en' => 'English', 'es' => 'Español'][$lang];
-$subject = 'Nouvelle demande de contact — ' . $nom . ($matiere !== '' ? ' (' . $matiere . ')' : '');
+$subject = 'Nouvelle demande de contact : ' . $nom . ($matiere !== '' ? ' (' . $matiere . ')' : '');
 
 $body  = "Nouvelle demande reçue depuis le site $SITE\n";
 $body .= str_repeat('-', 50) . "\n\n";
 $body .= "Nom        : $nom\n";
 $body .= "Email      : $email\n";
-$body .= "Téléphone  : " . ($tel !== '' ? $tel : '—') . "\n";
-$body .= "Matière    : " . ($matiere !== '' ? $matiere : '—') . "\n";
+$body .= "Téléphone  : " . ($tel !== '' ? $tel : '-') . "\n";
+$body .= "Matière    : " . ($matiere !== '' ? $matiere : '-') . "\n";
 $body .= "Langue     : $langue\n";
 $body .= "Date       : " . date('d/m/Y H:i') . "\n\n";
 $body .= "Message :\n$message\n\n";

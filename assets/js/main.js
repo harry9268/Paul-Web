@@ -1,4 +1,4 @@
-/* Maître Paul Van de Vondel — interactions · Impulsa Digital */
+/* Maître Paul Van de Vondel | interactions · Impulsa Digital */
 (() => {
   const d = document, root = d.documentElement, body = d.body;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -184,7 +184,7 @@
   if (mapBtn) mapBtn.addEventListener('click', () => {
     const f = d.createElement('iframe');
     f.src = 'https://www.google.com/maps?q=4+rue+de+Rome,+75008+Paris&z=16&output=embed';
-    f.loading = 'lazy'; f.title = 'Google Maps — 4 rue de Rome, 75008 Paris';
+    f.loading = 'lazy'; f.title = 'Google Maps, 4 rue de Rome, 75008 Paris';
     f.referrerPolicy = 'no-referrer-when-downgrade';
     mapBtn.closest('.map').appendChild(f);
     mapBtn.closest('.map__ph').remove();
