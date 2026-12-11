@@ -814,3 +814,14 @@ a.citem:hover > svg { transform: rotate(-45deg); }
 .tl-photo figcaption { margin-top: 12px; font-size: .82rem; color: rgba(255, 255, 255, .6); line-height: 1.5; }
 .tl-wrap .section-head { margin-bottom: 0; }
 @media (max-width: 860px) { .press { grid-template-columns: 1fr; } }
+
+/* Annuaire du Barreau */
+.annuaire { display: inline-flex; align-items: center; gap: 14px; margin: 0 0 30px; padding: 12px 20px 12px 12px; border-radius: 14px; border: 1px solid var(--line); background: #fff; transition: border-color .4s, transform .5s var(--ease), box-shadow .5s; }
+.annuaire:hover { border-color: var(--gold); transform: translateY(-3px); box-shadow: 0 20px 40px -28px rgba(10, 20, 41, .5); }
+.annuaire__ic { width: 44px; height: 44px; flex: none; border-radius: 50%; display: grid; place-items: center; background: var(--navy); color: var(--gold-l); }
+.annuaire__ic svg { width: 22px; height: 22px; }
+.annuaire b { display: block; font-weight: 500; font-size: .92rem; color: var(--navy); line-height: 1.35; }
+.annuaire small { font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-d); }
+.footer__verify { margin-top: 16px; font-size: .8rem; }
+.footer__verify a { display: inline-flex; align-items: center; gap: 8px; color: var(--gold-l); }
+.footer__verify svg { width: 15px; height: 15px; }
