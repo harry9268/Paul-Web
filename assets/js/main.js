@@ -152,6 +152,17 @@
     const r = proc.getBoundingClientRect();
     const p = Math.min(1, Math.max(0, (innerHeight * .75 - r.top) / (r.height + innerHeight * .25)));
     proc.style.setProperty('--p', p.toFixed(3));
+    // each step lights up in gold when the progress line reaches it
+    const line = proc.querySelector('.process__line');
+    const lineOn = line && getComputedStyle(line).display !== 'none';
+    const lr = lineOn ? line.getBoundingClientRect() : null;
+    proc.querySelectorAll('.step').forEach(st => {
+      const c = st.querySelector('.step__n').getBoundingClientRect();
+      const on = lineOn
+        ? p > 0 && p >= (c.left + c.width / 2 - lr.left) / lr.width - 0.002
+        : c.top < innerHeight * .7;
+      st.classList.toggle('on', on);
+    });
   }
 
   /* ---------- Language words highlight cycle ---------- */
